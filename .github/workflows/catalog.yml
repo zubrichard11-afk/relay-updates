@@ -1,0 +1,30 @@
+name: Relay public source index
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "relay-catalog/update.py"
+      - "relay-catalog/seeds.txt"
+      - ".github/workflows/catalog.yml"
+  schedule:
+    - cron: "23 */6 * * *"
+permissions:
+  contents: write
+concurrency: relay-index
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B relay-catalog/tests.py
+      - name: Validate public subscription metadata
+        run: python3 relay-catalog/update.py
+      - name: Commit metadata only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- relay-catalog/catalog.json
+          git diff --cached --quiet || git commit -m "Refresh Relay feed index"
+          git push origin HEAD:main
