@@ -1,179 +1,200 @@
 {
   "version": 1,
-  "generated": 1798673935,
+  "generated": 1798699595,
   "feeds": [
     {
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt",
-      "count": 2773,
-      "seen": 1798673935,
-      "hits": 6,
+      "count": 2744,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/best.txt",
-      "count": 1600,
-      "seen": 1798673935,
-      "hits": 6,
+      "count": 1590,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/data/githubmirror/ru-sni/vless.txt",
-      "count": 1377,
-      "seen": 1798673935,
-      "hits": 6,
+      "count": 1453,
+      "seen": 1798699595,
+      "hits": 7,
+      "miss": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt",
+      "count": 1405,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/medium.txt",
-      "count": 926,
-      "seen": 1798673935,
-      "hits": 6,
+      "count": 917,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_not_ru.txt",
-      "count": 492,
-      "seen": 1798673935,
-      "hits": 6,
+      "count": 639,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/DukeMehdi/FreeList-V2ray-Configs/main/Configs/Lite-DukeMehdi-Configs.txt",
       "count": 478,
-      "seen": 1798673935,
-      "hits": 6,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/sub.txt",
-      "count": 326,
-      "seen": 1798673935,
-      "hits": 6,
+      "count": 325,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
-      "count": 268,
-      "seen": 1798673935,
-      "hits": 6,
+      "count": 273,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/vless.txt",
-      "count": 210,
-      "seen": 1798673935,
-      "hits": 6,
-      "miss": 0
-    },
-    {
-      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt",
-      "count": 129,
-      "seen": 1798673935,
-      "hits": 6,
+      "count": 186,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_BASE64.txt",
-      "count": 116,
-      "seen": 1798673935,
-      "hits": 6,
+      "count": 141,
+      "seen": 1798699595,
+      "hits": 7,
+      "miss": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt",
+      "count": 130,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/imnocrew/vpn-configs/master/top100-vless.txt",
       "count": 100,
-      "seen": 1798673935,
-      "hits": 6,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified-lite.txt",
-      "count": 93,
-      "seen": 1798673935,
-      "hits": 6,
+      "count": 91,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt",
-      "count": 90,
-      "seen": 1798673935,
-      "hits": 6,
+      "count": 87,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/only_vless.txt",
       "count": 70,
-      "seen": 1798673935,
-      "hits": 6,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/mehrtat/vless-collector/main/vless.txt",
       "count": 66,
-      "seen": 1798673935,
-      "hits": 6,
-      "miss": 0
-    },
-    {
-      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt",
-      "count": 61,
-      "seen": 1798673935,
-      "hits": 6,
-      "miss": 0
-    },
-    {
-      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "count": 50,
-      "seen": 1798673935,
-      "hits": 6,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt",
-      "count": 50,
-      "seen": 1798673935,
-      "hits": 6,
+      "count": 20,
+      "seen": 1798699595,
+      "hits": 7,
+      "miss": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
+      "count": 15,
+      "seen": 1798699595,
+      "hits": 7,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/3.txt",
       "count": 258,
-      "seen": 1798673935,
-      "hits": 3,
+      "seen": 1798699595,
+      "hits": 4,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/vless/49202.txt",
       "count": 1,
-      "seen": 1798673935,
-      "hits": 3,
+      "seen": 1798699595,
+      "hits": 4,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/main/Config/vless.txt",
       "count": 232,
-      "seen": 1798673935,
-      "hits": 2,
+      "seen": 1798699595,
+      "hits": 3,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub2.txt",
       "count": 100,
-      "seen": 1798673935,
-      "hits": 2,
+      "seen": 1798699595,
+      "hits": 3,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Protocols/vless.txt",
-      "count": 77,
-      "seen": 1798673935,
-      "hits": 2,
+      "count": 52,
+      "seen": 1798699595,
+      "hits": 3,
       "miss": 0
     },
     {
       "url": "https://raw.githubusercontent.com/Andrejewild/hiddify-singbox-configs-ru/main/sub.txt",
       "count": 18,
-      "seen": 1798673935,
+      "seen": 1798699595,
+      "hits": 2,
+      "miss": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vless_base64.txt",
+      "count": 4855,
+      "seen": 1798699595,
+      "hits": 1,
+      "miss": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/13.txt",
+      "count": 88,
+      "seen": 1798699595,
+      "hits": 1,
+      "miss": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Export/v2rayN_PC/Vless-Reality-White-Lists-Rus-Mobile-v2rayN.txt",
+      "count": 15,
+      "seen": 1798699595,
       "hits": 1,
       "miss": 0
     },
@@ -182,7 +203,7 @@
       "count": 1,
       "seen": 1798673935,
       "hits": 1,
-      "miss": 0
+      "miss": 1
     }
   ]
 }
